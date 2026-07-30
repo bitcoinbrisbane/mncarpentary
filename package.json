@@ -1,0 +1,16 @@
+{
+  "name": "mncarpentary",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MN Carpentry — fence self-quoting web app + REST API",
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:*",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix server run build && npm --prefix client run build"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  }
+}
